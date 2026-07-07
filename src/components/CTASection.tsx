@@ -62,6 +62,8 @@ export default function CTASection() {
             className="w-full p-4 rounded-xl border border-gray-200" 
             value={formData.name}
             onChange={(e) => setFormData({...formData, name: e.target.value})}
+            onInvalid={(e) => (e.target as HTMLInputElement).setCustomValidity('Пожалуйста, введите ваше имя.')}
+            onInput={(e) => (e.target as HTMLInputElement).setCustomValidity('')}
           />
           <input 
             type="tel" 
@@ -70,6 +72,8 @@ export default function CTASection() {
             className="w-full p-4 rounded-xl border border-gray-200" 
             value={formData.phone}
             onChange={(e) => setFormData({...formData, phone: e.target.value})}
+            onInvalid={(e) => (e.target as HTMLInputElement).setCustomValidity('Пожалуйста, введите ваш номер телефона.')}
+            onInput={(e) => (e.target as HTMLInputElement).setCustomValidity('')}
           />
           <input 
             type="email" 
@@ -78,6 +82,8 @@ export default function CTASection() {
             className="w-full p-4 rounded-xl border border-gray-200 md:col-span-2" 
             value={formData.email}
             onChange={(e) => setFormData({...formData, email: e.target.value})}
+            onInvalid={(e) => (e.target as HTMLInputElement).setCustomValidity('Пожалуйста, введите ваш адрес электронной почты.')}
+            onInput={(e) => (e.target as HTMLInputElement).setCustomValidity('')}
           />
           <button 
             type="submit"
