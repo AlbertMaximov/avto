@@ -29,6 +29,12 @@ export default function ProjectSection({ project }: ProjectSectionProps) {
                 </li>
               ))}
             </ul>
+            <a
+              href="#cta-section"
+              className="inline-flex items-center text-[#0B5FFF] hover:text-[#094cc4] font-semibold transition-colors"
+            >
+              Записаться на демонстрацию →
+            </a>
           </motion.div>
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
