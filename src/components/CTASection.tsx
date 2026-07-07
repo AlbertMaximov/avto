@@ -27,7 +27,7 @@ export default function CTASection() {
 
   return (
     <section id="cta-section" className="py-24 relative overflow-hidden">
-      <img src="/images/cta_background_ai_1783426904547.jpg" alt="CTA Background" className="absolute inset-0 w-full h-full object-cover z-0" />
+      <img src="/images/cta_background_1783438377454.jpg" alt="CTA Background" className="absolute inset-0 w-full h-full object-cover z-0" />
       <div className="absolute inset-0 bg-[#0B5FFF]/90 z-10" />
       <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center relative z-20 text-white">
         <motion.h2

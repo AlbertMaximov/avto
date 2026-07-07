@@ -41,7 +41,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="rounded-3xl overflow-hidden aspect-square shadow-2xl"
         >
-          <img src="/images/hero_ai_dealership_1783426890849.jpg" alt="AI in dealership" className="w-full h-full object-cover" />
+          <img src="/images/hero_image_new_1783438866896.jpg" alt="AI in dealership" className="w-full h-full object-cover" />
         </motion.div>
       </div>
     </section>

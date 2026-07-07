@@ -18,7 +18,7 @@ export const projects: Project[] = [
       { icon: '📈', title: 'До +20% рост конверсии обращений', description: 'За счет быстрого выявления ошибок и обучения менеджеров.' }
     ],
     imagePrompt: 'modern car dealership call center, AI analyzing conversations on digital screens, neural network visualization, photorealistic, professional, high tech',
-    imagePath: '/images/call_quality_ui_1783426918335.jpg'
+    imagePath: '/images/call_quality_ai_new_1783438620332.jpg'
   },
   {
     id: 'car-seller',
@@ -37,7 +37,7 @@ export const projects: Project[] = [
       { icon: '👥', title: 'До 50% меньше нагрузки на менеджеров', description: 'Сотрудники подключаются только к действительно заинтересованным клиентам.' }
     ],
     imagePrompt: 'modern digital car sales consultant helping a client on a large touchscreen in a sleek car showroom, holographic car models, photorealistic, futuristic, professional',
-    imagePath: '/images/car_seller_ui_1783426930649.jpg'
+    imagePath: '/images/car_seller_ai_new_1783438636232.jpg'
   },
   {
     id: 'car-finder',
@@ -55,7 +55,7 @@ export const projects: Project[] = [
       { icon: '🎯', title: 'Максимально точные рекомендации', description: 'AI учитывает реальные потребности клиента, а не только параметры фильтра.' }
     ],
     imagePrompt: 'client interacting with AI interface on a car dealer website, neural network suggesting car models with attractive cards, clean modern UI, photorealistic, high tech',
-    imagePath: '/images/car_finder_ui_1783426943296.jpg'
+    imagePath: '/images/car_finder_ai_new_1783438649278.jpg'
   },
   {
     id: 'service-assistant',
@@ -74,6 +74,6 @@ export const projects: Project[] = [
       { icon: '⏳', title: 'До 40% меньше времени сотрудников на консультации', description: 'AI берет на себя ответы на типовые вопросы клиентов.' }
     ],
     imagePrompt: 'service advisor using AI assistant, digital interface with analytics and подсказки on tablet, modern service department, photorealistic, high tech',
-    imagePath: '/images/service_assistant_ui_1783426956633.jpg'
+    imagePath: '/images/service_assistant_ai_new_1783438663134.jpg'
   }
 ];
