@@ -1,0 +1,79 @@
+import { Project } from '../types';
+
+export const projects: Project[] = [
+  {
+    id: 'call-quality',
+    title: 'AI Контроль качества звонков',
+    description: 'Искусственный интеллект автоматически анализирует 100% телефонных разговоров.',
+    advantages: [
+      'соблюдение стандартов общения',
+      'выявляет ошибки менеджеров',
+      'оценивает качество консультаций',
+      'определяет причины потери клиентов',
+      'формирует рекомендации руководителю'
+    ],
+    measuredEffects: [
+      { icon: '📊', title: '100% звонков под контролем', description: 'AI анализирует каждый разговор без выборочной проверки.' },
+      { icon: '⏱', title: 'До 90% меньше времени на контроль', description: 'Руководитель получает готовую аналитику вместо ручного прослушивания.' },
+      { icon: '📈', title: 'До +20% рост конверсии обращений', description: 'За счет быстрого выявления ошибок и обучения менеджеров.' }
+    ],
+    imagePrompt: 'modern car dealership call center, AI analyzing conversations on digital screens, neural network visualization, photorealistic, professional, high tech',
+    imagePath: '/images/call_quality_ui_1783426918335.jpg'
+  },
+  {
+    id: 'car-seller',
+    title: 'AI-продавец автомобилей',
+    description: 'AI консультирует клиентов круглосуточно.',
+    advantages: [
+      'подобрать автомобиль',
+      'сравнить комплектации',
+      'ответить на вопросы',
+      'записать на тест-драйв',
+      'передать готового клиента менеджеру'
+    ],
+    measuredEffects: [
+      { icon: '🕒', title: '24/7 обработка обращений', description: 'Ни один клиент не остается без ответа.' },
+      { icon: '🚀', title: 'До +30% больше квалифицированных лидов', description: 'AI доводит клиента до готовности к покупке.' },
+      { icon: '👥', title: 'До 50% меньше нагрузки на менеджеров', description: 'Сотрудники подключаются только к действительно заинтересованным клиентам.' }
+    ],
+    imagePrompt: 'modern digital car sales consultant helping a client on a large touchscreen in a sleek car showroom, holographic car models, photorealistic, futuristic, professional',
+    imagePath: '/images/car_seller_ui_1783426930649.jpg'
+  },
+  {
+    id: 'car-finder',
+    title: 'AI-подбор автомобиля',
+    description: 'Вместо обычного фильтра клиент просто описывает свои пожелания.',
+    advantages: [
+      'быстрый подбор',
+      'повышение конверсии сайта',
+      'современный пользовательский опыт',
+      'увеличение количества заявок'
+    ],
+    measuredEffects: [
+      { icon: '⚡', title: 'До 3 раз быстрее подбор автомобиля', description: 'Вместо сложных фильтров — обычный диалог с AI.' },
+      { icon: '📈', title: 'До +25% рост конверсии сайта', description: 'Больше посетителей оставляют заявки.' },
+      { icon: '🎯', title: 'Максимально точные рекомендации', description: 'AI учитывает реальные потребности клиента, а не только параметры фильтра.' }
+    ],
+    imagePrompt: 'client interacting with AI interface on a car dealer website, neural network suggesting car models with attractive cards, clean modern UI, photorealistic, high tech',
+    imagePath: '/images/car_finder_ui_1783426943296.jpg'
+  },
+  {
+    id: 'service-assistant',
+    title: 'AI-ассистент сервисного отдела',
+    description: 'AI помогает сотрудникам сервиса.',
+    advantages: [
+      'отвечает на вопросы клиентов',
+      'помогает записаться на обслуживание',
+      'наминает о ТО',
+      'предлагает дополнительные услуги',
+      'консультирует по стоимости работ'
+    ],
+    measuredEffects: [
+      { icon: '📅', title: 'До +30% онлайн-записей в сервис', description: 'AI автоматически помогает клиенту записаться.' },
+      { icon: '💰', title: 'До +15% рост среднего чека', description: 'За счет персональных рекомендаций дополнительных работ.' },
+      { icon: '⏳', title: 'До 40% меньше времени сотрудников на консультации', description: 'AI берет на себя ответы на типовые вопросы клиентов.' }
+    ],
+    imagePrompt: 'service advisor using AI assistant, digital interface with analytics and подсказки on tablet, modern service department, photorealistic, high tech',
+    imagePath: '/images/service_assistant_ui_1783426956633.jpg'
+  }
+];
